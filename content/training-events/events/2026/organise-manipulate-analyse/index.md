@@ -9,11 +9,22 @@ eventTime: "1 PM - 2 PM AEST"
 location: "Online"
 cost: "Free"
 organiser: "Australian Research Data Commons (ARDC)"
-category: WEBINAR
+category: RECORDING
 pastEvent: false
 ---
 
+<div align="center">
+<iframe 
+width="700" 
+height="460" 
+src="https://www.youtube.com/embed/bD736AMGjsQ?si=-GKDP80QIRengbjf" 
+frameborder="0" 
+allow="autoplay; encrypted-media"  
+allowfullscreen></iframe>
+</div>
 
+
+<br>
 Part of the HASS and Indigenous Research Data Commons Webinar Series.
 
 This webinar introduces LDaCA Wordflow, a free, open-source app from the Language Data Commons of Australia that brings analysis of large text corpora to anyone, no programming required. The session covers corpus-scale analysis in a point-and-click interface: word frequencies, concordances, trends over time and topic models. You’ll also see this year’s new AI-assisted annotation in action, and the design choices that keep every result traceable to the source text. Your own codebook and hand-coded sample set the standard before a model codes the rest.

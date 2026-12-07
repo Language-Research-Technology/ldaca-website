@@ -75,13 +75,13 @@ title: "Documents & policies"
       {
         title: 'Privacy policy',
         description: 'Describes what information we collect about users and how we manage personal information.',
-        link: '',
+        link: '/privacy',
         image: '/about/documents-policies/PrivacyPolicy.png',
       },
       {
         title: 'Takedown policy',
         description: 'Outlines the mechanism for requesting an adjustment to the access conditions of published materials.',
-        link: '',
+        link: '/about/documents-policies/LDaCATakedownPolicy.pdf',
         image: '/about/documents-policies/TakedownPolicy.png',
       },
       {
@@ -107,5 +107,11 @@ title: "Documents & policies"
         description: 'Recaps and evaluates our work in 2025.',
         image: '/about/documents-policies/YearinReview2025.png',
         link: '/about/documents-policies/LDaCA_2025YearinReview.pdf',
+      },
+            {
+        title: 'Response to feedback on the LDaCA mid-point review survey (2026)',
+        description: 'LDaCA’s response to community feedback received during the 2026 mid-point co-design process.',
+        image: '/about/documents-policies/midpointreviewsurveyresponse.png',
+        link: '/about/documents-policies/2026-ldaca-mid-point-review-survey_response.pdf',
       },
     ]"/>
