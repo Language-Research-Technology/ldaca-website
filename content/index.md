@@ -102,8 +102,8 @@ description = "Whether you’re collecting, caring for, finding, accessing or re
   heading="EVENTS & RECORDINGS"
   :items="[
     {
-      title: 'Point-and-click text analytics: an introduction to LDaCA Wordflow',
-      link: '/training-events/events/2026/point-click-wordflow'
+      title: 'Organise, Manipulate and Analyse Text Data with Wordflow',
+      link: '/training-events/events/2026/organise-manipulate-analyse'
     },
     {
       title: 'RO-Crate clinic drop-in',

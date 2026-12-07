@@ -22,10 +22,6 @@ title: "Events"
   :opacity="100"
   heading="UPCOMING EVENTS"
   :items="[
-      {
-        title: 'Organise, Manipulate and Analyse Text Data with Wordflow',
-        link: '/training-events/events/2026/organise-manipulate-analyse',
-    },
     {
         title: 'RO-Crate clinic drop-in',
         link: '/training-events/events/ro-crate-clinic-drop-in',
@@ -41,6 +37,10 @@ title: "Events"
   heading="EVENT RECORDINGS"
   buttonText="Watch recording"
   :items="[
+        {
+        title: 'Organise, Manipulate and Analyse Text Data with Wordflow',
+        link: '/training-events/events/2026/organise-manipulate-analyse',
+    },
   {
         title: 'Text analytics without code: Teach AI your codebook (LDaCA Wordflow)',
         link: '/training-events/events/2026/wordflow-online-workshop',
