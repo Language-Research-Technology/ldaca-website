@@ -15,6 +15,19 @@
 
 This presentation was delivered at eResearch 2026 in Melbourne by PT as Rosanna was unable to attend. We wrote the presentation together with the help of the Language Data Commons of Australia (LDaCA) team. Our attendance at the conference was paid by the LDaCA (University of Queensland), supported by coinvestment from the Australian Research Data Commons (ARDC).
 
+<div align="center">
+<iframe
+  width="800"
+  height="460"
+  src="https://www.youtube.com/embed/EUcRo3J0l_s?si=Nxg_bKO-Npg0cbL2"
+  frameborder="0"
+  allow="autoplay; encrypted-media"
+  allowfullscreen
+>
+</iframe>
+<figcaption>Rosanna Smith from the Language Data Commons of Australia (LDaCA) introduces RO-Crate Machine Actionable Schemas and Profiles (MASP), a new approach to simplifying the development and implementation of linked-data schemas and metadata profiles. Rosanna shares how MASP can support metadata standardisation, collection preparation, data validation and interoperability, enabling the development of more flexible and reusable research infrastructure. Co-authored by Rosanna Smith and Peter Sefton, this presentation was originally developed for eResearch Australasia 2026.</figcaption>
+</div>
+
 
 <section typeof='http://purl.org/ontology/bibo/Slide'>
 <figure>
