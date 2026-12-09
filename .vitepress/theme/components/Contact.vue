@@ -25,10 +25,10 @@ const buttonColors = theme.value.buttonColors || { bg: '#79A38D', text: '#ffffff
 
           <div class="mb-10">
             <h2 class="pb-5">Get in touch</h2>
-            <a href="mailto:contact@ldaca.edu.au" target="_blank" rel="noopener noreferrer"
+            <a href="mailto:info@ldaca.edu.au" target="_blank" rel="noopener noreferrer"
               class="pb-4 text-[#79A38D] text-lg font-bold flex items-center gap-3 hover:underline hover:decoration-dotted hover:decoration-2 hover:underline-offset-8">
               <img :src="resolveUrl('/images/contact/Mail.svg')" alt="" class="w-9 h-full">
-              <span>contact@ldaca.edu.au</span>
+              <span>info@ldaca.edu.au</span>
             </a>
           </div>
 
